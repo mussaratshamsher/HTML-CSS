@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+function sayHello(name, age) {
+    // document.write("welcome Here!");
+    if (name == "" || age == "")
+    return "Add values to the fields";
+    document.write("Hello" + name +  "! You are " + age + " years old" )
+}
+    </script>
+</head>
+<!-- Fucntions: set of statments to perform specific task  -->
+<body>
+    <p>Click the following button to call the fucntion</p>
+    <form>
+        <input name="t1" placeholder="Enter your name"/> <br>
+        <input name="t2" placeholder="Enter your age"/> <br>
+        <input type="button" onclick="sayHello(t1.value, t2.value)" value="sayHello">
+    </form>
+</body>
+</html>

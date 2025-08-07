@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var tutorials = 
+            {
+                title: "Image Gallery with Autoplay",
+                link: "autoplay.html",
+                topic: "objects",
+                mode: "online",
+            }
+            document.write("<h1>" + tutorials.title + "</h1>");
+            document.write("<p>Topic: " + tutorials.topic + "</p>");
+            document.write("<p>Mode: " + tutorials.mode + "</p>");
+
+            var txt = "";
+            var x;
+            for (x in tutorials) {
+                txt += tutorials[x] + "<br>";
+            }
+            document.write("<p>" + txt + "</p>");
+    </script>
+</body>
+</html>

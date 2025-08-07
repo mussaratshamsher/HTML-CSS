@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+        function Redirect() { 
+            window.open("http://www.google.com", "_blank"); //auto redirect to blank
+            // window.location.href = "http://www.google.com"; //auto redirect to same tab
+            // window.location= "http://www.google.com"; if use button redirect
+        }
+    </script>
+</head>
+<!-- <body>   using a button
+    <p>Click on the following button to redirect to google.com</p>
+    <form action="">
+        <input type="button" value="Redirect to Google" onclick="Redirect()" target="_blank">
+    </form>
+</body> -->
+
+     <!-- onload method -->
+<body onload="setTimeout(Redirect, 5000)">
+    <p>You will be redirected to Google in 5 seconds...</p>
+    
+</body>
+</html>

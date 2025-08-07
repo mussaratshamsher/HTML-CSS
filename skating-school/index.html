@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.0.3/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick-theme.min.css" />
+    <link rel="icon" type="icon" href="/images/logo.png">
+    <title>Skating School</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> <!-- Include jQuery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.min.js"></script> <!-- Include Slick JS -->
+</head>
+
+<body class="container max-w-[1440px] mx-auto">
+
+    <!-- Header Section -->
+    <nav class="w-full lg:max-w-[1440px] mx-auto h-20 flex flex-row justify-between p-5 fixed bg-white z-20">
+        <img src="/images/logo.png" alt="Logo" class="w-20 h-10">
+        <div class="relative">
+            <!-- Hamburger button -->
+            <button id="hamburger" class="block lg:hidden px-3 py-2 text-red-600 z-30">
+                <i class='bx bx-menu' style="font-size: 24px;"></i>
+            </button>
+
+            <!-- Menu list for small/medium screens (hamburger) -->
+            <ul class="flex flex-col lg:hidden " id="menu-list-small">
+                <li class="flex" id="li"><a href="/index" class="p-2">HOME</a></li>
+                <li class="flex" id="li"><a href="/about" class="p-2">ABOUT</a></li>
+                <li class="flex" id="li"><a href="/index" class="p-2">SKATING</a></li>
+                <li class="flex" id="li"><a href="/index" class="p-2">SHOP</a></li>
+                <li class="flex" id="li"><a href="/index" class="p-2">CONTACT US</a></li>
+            </ul>
+
+            <!-- Menu list for large screens (buttons) -->
+            <ul class="lg:flex-row justify-evenly items-center list-none lg:ml-20 lg:mr-20 hidden lg:flex" id="menu-list-large">
+                <li class="flex" id="li"><a href="/index" class="p-2">HOME</a></li>
+                <li class="flex" id="li"><a href="/about" class="p-2">ABOUT</a></li>
+                <li class="flex" id="li"><a href="/index" class="p-2">SKATING</a></li>
+                <li class="flex" id="li"><a href="/index" class="p-2">SHOP</a></li>
+                <li class="flex" id="li"><a href="/index" class="p-2">CONTACT US</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- End Header Section -->
+
+    <!-- Hero Slider Section -->
+    <div class="your-slider-class absolute md:pt-20 max-w-[1440px] mx-auto lg:mt-0">
+        <div class="slide 1">
+            <hr class="border border-red-600 mx-5 my-2 lg:hidden ">
+            <div class="grid grid-cols-3 gap-2 md:gap-10 lg:gap-40 ml-5 md:ml-20 lg:ml-60">
+                <div class="col-span-1 mt-20">
+                    <h1 class="lg:text-7xl text-lg md:text-xl font-bold md:font-extrabold">Skating Board School</h1>
+                    <a href="/about"> <button class="mt-10 text-thin md:text-lg" id="btn"><b>READ MORE</b></button></a>
+                </div>
+                <div class="col-span-2">
+                    <img src="/images/banner_img.png" alt="" class="w-72 h-60 lg:w-96 lg:h-96 ">
+                </div>
+            </div>
+        </div>
+        <div class="slide 2">
+            <hr class="border border-red-600 mx-5 my-2 lg:hidden">
+            <div class="grid grid-cols-3 gap-2 lg:gap-40 ml-5 md:ml-20 lg:ml-60">
+                <div class="col-span-1 mt-20">
+                    <h1 class="lg:text-7xl text-lg md:text-xl font-bold md:font-extrabold">Place to Learn Skating</h1>
+                    <a href="/about"><button class="mt-10 text-thin md:text-lg" id="btn"><b>READ MORE</b></button></a>
+                </div>
+                <div class="col-span-2">
+                    <img src="/images/banner_img.png" alt="" class="w-80 h-80 md:w-96 md:h-96 ">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Hero Slider Section -->
+
+    <!-- Footer or other content here -->
+
+
+
+
+
+
+
+    
+    <script>
+        // JavaScript to toggle the visibility of the menu
+        document.getElementById('hamburger').addEventListener('click', function () {
+            const menuList = document.getElementById('menu-list-small');
+            // Toggle the hidden class to show or hide the menu
+            menuList.classList.toggle('hidden');
+        });
+
+        // Slick slider initialization
+        const settings = {
+            dots: true,
+            infinite: true,
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            autoplay: true,
+            arrows: false,
+            speed: 2000,
+            autoplaySpeed: 2000,
+        };
+
+        $(document).ready(function () {
+            $('.your-slider-class').slick(settings); // Initialize Slick
+        });
+    </script>
+
+</body>
+
+</html>

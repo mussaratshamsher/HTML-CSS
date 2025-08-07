@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- TITLE -->
+  <title> Liquid Glass Login Form</title>
+
+  <!-- Remix Icon CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+ 
+</head>
+<body>
+  <main class="main">
+    <h1 class="heading">Liquid Glass Login</h1>
+
+    <div class="liquid-glass">
+      <div class="liquid-glass--bend"></div>
+      <div class="liquid-glass--face"></div>
+      <div class="liquid-glass--edge"></div>
+
+      <!-- Drag Handle -->
+      <div class="glass-drag-handle"></div>
+
+      <div class="liquid-glass__menus">
+        <form class="login-form" action="#" method="POST">
+          <h2>Sign In</h2>
+
+          <div class="input-group">
+            <input type="text" placeholder="Username" required />
+            <i class="ri-user-line"></i>
+          </div>
+
+          <div class="input-group">
+            <input type="password" placeholder="Password" required />
+            <i class="ri-lock-line"></i>
+          </div>
+
+          <div class="forgot-password">Forgot Password?</div>
+
+          <button type="submit">Login</button>
+        </form>
+      </div>
+    </div>
+  </main> 
+
+  <!-- SVG Filter -->
+  <svg style="display: none" xmlns="http://www.w3.org/2000/svg">
+    <filter id="filter" x="0" y="0" width="100%" height="100%" filterUnits="objectBoundingBox">
+    <feTurbulence type="fractalNoise" baseFrequency="0.003 0.007" numOctaves="1" result="turbulence"/>
+    <feDisplacementMap in="SourceGraphic" in2="turbulence" scale="200" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  </svg>
+
+
+
+   
+
+
+
+  
+
+  <!-- GSAP & Draggable -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/Draggable.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

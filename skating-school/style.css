@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+* {
+    box-sizing: border-box !important;
+}
+
+.container {
+    max-width: 1170px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+#li {  
+    position: relative; 
+    color: black;  
+    padding-left: 20px;  
+    padding-right: 20px;  
+    background: white;  
+    overflow: hidden; 
+}  
+#li::after {  
+    content: ''; 
+    position: absolute;  
+    left: 0;  
+    bottom: 0;  
+    height: 5px; 
+    width: 100%;
+    background: -webkit-gradient(linear, left top, right top, from(blue), to(white), color-stop(0.5, orange));   
+    transform: scaleX(0);  
+    transition: transform 0.3s ease; 
+}  
+#li:hover {  
+    background: red;  
+    color: white; 
+    border-radius: 50px; 
+}  
+#li:hover::after {  
+    transform: scaleX(1); 
+}
+
+/* button  */
+#btn {  
+    position: relative; 
+    color: black;  
+    padding-left: 20px;  
+    padding-right: 20px;
+    border-radius: 50px;  
+    background: rgb(245, 66, 66);  
+    overflow: hidden; 
+}  
+#btn::after {  
+    content: ''; 
+    position: absolute;  
+    left: 0;  
+    bottom: 0;  
+    height: 5px; 
+    width: 100%;
+    background: -webkit-gradient(linear, left top, right top, from(blue), to(white), color-stop(0.5, orange));   
+    transform: scaleX(0);  
+    transition: transform 0.3s ease; 
+}  
+#btn:hover {  
+    background: red;  
+    color: white; 
+    border-radius: 50px; 
+}  
+#btn:hover::after {  
+    transform: scaleX(1); 
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookies</title>
+    <script>
+     function WriteCookie() {
+       if(document.myform.customer.value == "") {
+        alert("Enter some value");
+        return;
+       }
+       var cookievalue = escape(document.myform.customer.value) + ":";
+       document.cookie = "name" + cookievalue;
+       document.write("setting cookies : " +"name" + cookievalue);
+    }   
+    </script>
+    
+</head>
+<body>
+    <!-- cookies : used for maintaining state on client -->
+    <!-- Stored on client's machine, when user visits again, the website reads the data from the cookie  -->
+ <!-- 2 types of cookies:  -->
+<!--a.  Session cookie : which does not have lifetime
+    b.   Persistent cookie: persist until you remove it  -->
+</body>
+<form name="n=myform" action="">
+    Enter name: <input type="text" name="customer">
+    <input type="button" value="set cookie" onclick="WriteCookie();">
+</form>
+</html>

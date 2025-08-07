@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animations</title>
+  <script>
+    var arr = [
+      "images/img1.jpg",
+      "images/img2.jpg",
+      "images/img3.jpg",
+      "images/img4.jpg"
+    ];
+    var i = 1;
+    var ref;
+
+    function picLab() {
+      document.images[0].src = arr[i];
+      i++;
+      if (i >= arr.length) i = 0;
+      ref = setTimeout(picLab, 1000); // change image every second
+    }
+
+    function start() {
+      picLab();
+    }
+
+    function stop() {
+      clearTimeout(ref); // stop the timeout loop
+    }
+  </script>
+</head>
+<body onload="start()">
+  <img
+    src="images/img1.jpg"
+    alt="Slideshow"
+    name="img1"
+    width="300"
+    height="200"
+    onmouseover="stop()"
+    onmouseout="start()"
+  />
+</body>
+</html>

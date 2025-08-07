@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iteration Statements</title>
+</head>
+<body>
+         <!-- Excutes set ot Statements several times -->
+     <!-- Keeps on excuting untill condition becomes true  -->
+              <!-- 3- types: for, while, do-while  -->
+    <script>
+//1: For loop : used when number of iterations are known
+var i;
+for (i=1; i<=10; i++){
+    document.write("i" + i + "<br/>");
+}
+        //  to find even number
+for (i=1; i<=10; i++){
+    if (i%2 == 0){
+        document.write("i" + i + "<br/>");
+    }
+}
+        // Factorial
+ var i;
+ var product = 1
+ var num = parseInt(prompt("Enter a number", "Enter a number"));
+for (i = 1; i <= num; i++) {
+    product = product * i;
+}
+document.write("Factorial of " + num + " is " + product);
+ //////////////////////////////////////////////////////////////////
+//  2. While Loop: when iterations are not known, iterate over a particular condition
+    var num = parseInt(prompt("Enter a number", "Enter a number"));
+    var count = 0;
+    while (num > 0) {
+        num = Math.trunc(num / 10); // truncate decimal digit 
+        count++;
+    }
+    document.write("Number of digits are " + count);
+///////////////////////////////
+  // 3. Do while: loop runs atleast once n then checks for condition
+    var actualpin = 979;
+    var pin;
+    var count = 0;
+    do {
+        pin = parseInt(prompt("Enter your pin", "Enter your pin"));
+        count++;     
+    } while (pin != actualpin && count < 3);
+    if (pin == actualpin) {
+        document.write("Welcome User");
+    } else {
+        document.write("Account Locked");
+    }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- operators : symbol on which we perform operation -->
+    <script>
+//    1. Arithmatic operator
+var num1 = 20 , num2 = 10; 
+document.write(num1 + num2);
+document.write(num1 - num2);
+document.write(num1 *num2);
+document.write(num1 / num2);
+document.write(num1 % num2);
+// 2. Assignment operator 
+result = num1 + num2;
+document.write(result);
+num1 = num1 + 4;
+document.write(num1);
+num1 += 10;
+document.write(num1);
+ // 3. unary operator
+ var num = 10;
+
+ var result = ++num;
+ document.write(result);
+
+ var result = --num;
+ document.write(result);
+// 4. ternary operator
+var uid = prompt("Enter your id");
+var pwd = prompt("Enter your password");
+// AND
+var message = (uid== "John" && pwd == "1234") ? "Welcome" : "Invalid Credentials";
+document.write(message);
+alert( message);
+// OR
+var message = (uid== "John" || pwd == "1234") ? "Welcome" : "Invalid Credentials";
+document.write(message);
+alert( message);
+// NOT: returns True of False or reverse the condition
+ //5. comparison operator
+ var number = 50;
+ document.write(number ==10);
+ document.write(number !=10);
+ document.write(number >10);
+ document.write(number <10)
+ document.write(number >=10);
+ document.write(number <=10);
+
+    </script>
+</body>
+</html>
